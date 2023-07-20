@@ -1,12 +1,12 @@
 # MD-LINKS
 
-Você está tendo acesso ao Markdown Links, uma biblioteca desenvolvida para permitir o acesso tanto aos usuários<p> apaixonados por tecnologias
- e que estão desbravando o mundo da programação quanto aos desenvolvedores(as) profissionais. 
+You are gaining access to Markdown Links, a library designed to allow access to both technology-loving users<p>
+  and who are pioneering the world of programming for professional developers.
 
-A biblioteca vai te auxiliar na leitura e validação de links presentes em arquivos no formato Markdown (.md).
+The library will help you read and validate links in files in Markdown format (.md).
 
-Ela pode ser utilizada através de uma interface de linha de comando (CLI) e é compatível com projetos Node.js.
+It can be used through a command line interface (CLI) and is compatible with Node.js projects.
 
 
 
-[link do Readme base](https://github.com/Laboratoria/SAP010-md-links)
+[base Readme link](https://github.com/Laboratoria/SAP010-md-links)
