@@ -1,3 +1,1 @@
-Desenvolvedora Aline Ferreira 
-
-All rights reserved
+Desenvolvedora Aline Ferreira - All rights reserved
