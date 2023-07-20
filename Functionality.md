@@ -1,6 +1,6 @@
-## Functionality:
+Funcionalidades:
 
-* reading from a .md file
-* identification of the links contained therein
-* validation of each link through HTTP requests
-* Get stats on found links such as total links, unique links, and broken links.
+* A biblioteca é capaz de ler arquivos no formato Markdown (.md).
+* Identificar e extrair links presentes nos arquivos 
+* Validação de cada link através de requisições HTTP
+* Obter estatísticas sobre os links encontrados, tais como o total de links, links únicos e links quebrados.
