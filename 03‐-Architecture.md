@@ -1,7 +1,7 @@
 
 # Introdução
 
-Este documento descreve a estrutura de diretórios e arquivos para o projeto "SAP010-md-links".<p> Ele tem como objetivo fornecer uma visão geral organizada dos componentes do projeto, facilitando a navegação e o entendimento dos desenvolvedores, colaboradores e usuários.
+Este documento descreve a estrutura de diretórios e arquivos para o projeto "SAP010-md-links".<p> Ele tem como objetivo fornecer uma visão geral organizada dos componentes do projeto, facilitando a navegação e o entendimento aos desenvolvedores, colaboradores e usuários.
 
 ##  hierarquia de diretórios e arquivos do projeto "SAP010-md-links":
 
