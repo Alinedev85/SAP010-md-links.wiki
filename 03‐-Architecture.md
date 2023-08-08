@@ -6,13 +6,14 @@ Este documento descreve a estrutura de diretórios e arquivos para o projeto "SA
 ##  hierarquia de diretórios e arquivos do projeto "SAP010-md-links":
 
 SAP010-md-links/<br>
+├── coverage<br>
 ├── files/<br>
-│   ├── files.md<br>
-│   └── noFiles.md<br>
+│   └── files.md<br>
 ├── src/<br>
 │   ├── cli.js<br>
 │   └── index.js<br>
 ├── test/<br>
+│   ├── files-test.md
 │   └── md-link.spec.js<br>
 ├── .editorconfig<br>
 ├── .eslinttrc<br>
